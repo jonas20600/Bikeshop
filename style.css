@@ -1,0 +1,154 @@
+/* Grundlegendes Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    line-height: 1.6;
+}
+
+/* HEADER: Das Bild ganz oben über die komplette Breite */
+header {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('header-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-align: center;
+    border-bottom: 4px solid #ff9900;
+}
+
+header h1 {
+    font-size: 55px;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 15px rgba(0,0,0,0.8);
+}
+
+/* NAVIGATION: Styling der Menüleiste */
+nav {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 20px 30px;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #ff9900;
+    color: #000000;
+}
+
+/* HERO: Der Bereich unter dem Menü (z.B. für "Downhill") */
+.hero-section {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.2)), url('hero-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+.hero-section h2 {
+    font-size: 48px;
+    border-bottom: 5px solid #ff9900;
+    padding-bottom: 10px;
+    text-shadow: 2px 2px 10px #000;
+}
+
+/* HAUPT-CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.product-card {
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Das Bike-Bild */
+.bike-display {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    transition: transform 0.5s ease;
+}
+
+.bike-display:hover {
+    transform: scale(1.02);
+}
+
+/* Preis und Button */
+.price-tag {
+    font-size: 42px;
+    color: #2c3e50;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.buy-button {
+    background-color: #ff9900;
+    color: #000000;
+    border: none;
+    padding: 22px 80px;
+    font-size: 24px;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(255, 153, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.buy-button:hover {
+    background-color: #e68a00;
+    box-shadow: 0 8px 20px rgba(255, 153, 0, 0.6);
+    transform: translateY(-3px);
+}
+
+.buy-button:active {
+    transform: translateY(1px);
+}
+
+/* Footer */
+footer {
+    background-color: #1a1a1a;
+    color: #777;
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 60px;
+}
